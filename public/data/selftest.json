@@ -17,7 +17,7 @@
       "Acadians"
     ],
     "expected_count": 1,
-    "first_ids": ["DP20001886"]
+    "first_ids": ["DP40001886"]
   },
   {
     "label": "en: two subjects AND",
@@ -29,7 +29,7 @@
       "Age - groups"
     ],
     "expected_count": 1,
-    "first_ids": ["DP20001886"]
+    "first_ids": ["DP40001886"]
   },
   {
     "label": "en: two subjects OR",
@@ -91,7 +91,7 @@
       "mort"
     ],
     "expected_count": 2229,
-    "first_ids": ["AP30003624", "DP20017773", "DP20001886", "DP20001885", "DP20002720"],
+    "first_ids": ["AP30003624", "DP40017773", "DP40001886", "DP20001885", "DP20002720"],
     "kw_text": "\"place of birth\" mort",
     "kw_or": true
   },
