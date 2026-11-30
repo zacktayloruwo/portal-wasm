@@ -5,7 +5,7 @@
     "count_sql": "SELECT COUNT(*) AS n FROM inventory_en",
     "ids_sql": "SELECT id FROM inventory_en ORDER BY itemYearsCovered[1] ASC NULLS LAST, itemTitle ASC NULLS LAST, id ASC LIMIT 5",
     "params": [],
-    "expected_count": 23351,
+    "expected_count": 23333,
     "first_ids": ["RP10000703", "DP20002458", "DP20002459", "DP20002460", "DP20002461"]
   },
   {
@@ -17,7 +17,7 @@
       "Acadians"
     ],
     "expected_count": 1,
-    "first_ids": ["DP40001886"]
+    "first_ids": ["DP20001886"]
   },
   {
     "label": "en: two subjects AND",
@@ -29,7 +29,7 @@
       "Age - groups"
     ],
     "expected_count": 1,
-    "first_ids": ["DP40001886"]
+    "first_ids": ["DP20001886"]
   },
   {
     "label": "en: two subjects OR",
@@ -40,7 +40,7 @@
       "Acadians",
       "Age - groups"
     ],
-    "expected_count": 7593,
+    "expected_count": 7576,
     "first_ids": ["DP20002459", "DP20002460", "AP30003624", "DP20002464", "DP20002465"]
   },
   {
@@ -70,8 +70,8 @@
       "mort",
       "mort"
     ],
-    "expected_count": 89,
-    "first_ids": ["DP20002457", "DP20001130", "DP20000753", "DP20000754", "DP20000765"],
+    "expected_count": 72,
+    "first_ids": ["DP20002457", "DP20001130", "DP20000754", "DP20000765", "DP20000761"],
     "kw_text": "\"place of birth\" mort",
     "kw_or": false
   },
@@ -90,8 +90,8 @@
       "mort",
       "mort"
     ],
-    "expected_count": 2246,
-    "first_ids": ["AP30003624", "DP40017773", "DP40001886", "DP20001885", "DP20002720"],
+    "expected_count": 2229,
+    "first_ids": ["AP30003624", "DP20017773", "DP20001886", "DP20001885", "DP20002720"],
     "kw_text": "\"place of birth\" mort",
     "kw_or": true
   },
